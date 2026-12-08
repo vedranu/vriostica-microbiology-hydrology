@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pdf
+~$*
+.DS_Store
+Thumbs.db
+# the manuscript is under review at the journal: manuscript files and the scripts that typeset it stay out of the public repository
+*.docx
+manuscript/
+scripts/03_build_manuscript.py
+scripts/04_build_manuscript_mdpi.py
+scripts/06_build_manuscript_mdpi_v2.py
+scripts/mkdoc.js

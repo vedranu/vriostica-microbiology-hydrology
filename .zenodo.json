@@ -1,0 +1,55 @@
+{
+  "title": "vriostica-microbiology-hydrology: data and code for 'Seasonal and hydrological patterns of faecal indicator bacteria and heterotrophic plate counts in a karst drinking-water spring in Bosnia and Herzegovina'",
+  "upload_type": "dataset",
+  "description": "Monthly microbiological and physico-chemical data for the raw water of the Vrioštica karst spring (Ljubuški, Bosnia and Herzegovina), 2017–2019, with the mean monthly discharge of the Trebižat river, and the fully reproducible Python analysis behind the manuscript submitted to Applied Microbiology (MDPI): descriptive and rank-based statistics, negative-binomial and logistic regression, ROC analysis and sensitivity analyses. Data originate from the doctoral dissertation of M. Bubalo (University of Mostar, 2025); hydrological data courtesy of Agencija za vodno područje Jadranskog mora, Mostar.",
+  "creators": [
+    {
+      "name": "Bubalo, Marijana",
+      "affiliation": "Faculty of Agriculture and Food Technology, University of Mostar"
+    },
+    {
+      "name": "Uroš, Vedran",
+      "affiliation": "University Department of Professional Studies, University of Split; Faculty of Organization and Informatics, University of Zagreb",
+      "orcid": "0009-0007-6568-0827"
+    },
+    {
+      "name": "Jelić, Marko",
+      "affiliation": "University Department of Professional Studies, University of Split; Association Scientia populo, Knin",
+      "orcid": "0009-0006-4135-5221"
+    },
+    {
+      "name": "Frece, Jadranka",
+      "affiliation": "Faculty of Food Technology and Biotechnology, University of Zagreb"
+    },
+    {
+      "name": "Repić, Ivana",
+      "affiliation": "Faculty of Food Technology and Biotechnology, University of Zagreb"
+    },
+    {
+      "name": "Frece, Nino",
+      "affiliation": "Biognost, Zagreb"
+    },
+    {
+      "name": "Primorac, Jurica",
+      "affiliation": "Faculty of Agriculture and Food Technology, University of Mostar"
+    },
+    {
+      "name": "Vasilj, Višnja",
+      "affiliation": "Faculty of Agriculture and Food Technology, University of Mostar"
+    }
+  ],
+  "keywords": [
+    "karst spring",
+    "faecal indicator bacteria",
+    "Escherichia coli",
+    "intestinal enterococci",
+    "total coliforms",
+    "heterotrophic plate count",
+    "turbidity",
+    "drinking water",
+    "Vrioštica",
+    "Bosnia and Herzegovina"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}

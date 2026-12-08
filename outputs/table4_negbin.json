@@ -1,0 +1,332 @@
+[
+ {
+  "model": "TC ~ lQ",
+  "AIC": 451.48471307466895,
+  "params": {
+   "Intercept": 5.683,
+   "lQ": -0.429,
+   "alpha": 1.372
+  },
+  "p": {
+   "Intercept": 0.0,
+   "lQ": 0.3863,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.0016115842262989233
+ },
+ {
+  "model": "TC ~ lTurb",
+  "AIC": 445.16232553072064,
+  "params": {
+   "Intercept": 5.524,
+   "lTurb": 0.664,
+   "alpha": 1.203
+  },
+  "p": {
+   "Intercept": 0.0,
+   "lTurb": 0.0032,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.0157808661312695
+ },
+ {
+  "model": "TC ~ lQ + lTurb",
+  "AIC": 441.9672511532106,
+  "params": {
+   "Intercept": 6.808,
+   "lQ": -1.128,
+   "lTurb": 0.907,
+   "alpha": 1.078
+  },
+  "p": {
+   "Intercept": 0.0,
+   "lQ": 0.0156,
+   "lTurb": 0.0001,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.027423694550208877
+ },
+ {
+  "model": "TC ~ lQ + lTurb + C(season)",
+  "AIC": 431.82381036410465,
+  "params": {
+   "Intercept": 6.201,
+   "C(season)[T.wet]": 1.306,
+   "lQ": -1.454,
+   "lTurb": 0.677,
+   "alpha": 0.824
+  },
+  "p": {
+   "Intercept": 0.0,
+   "C(season)[T.wet]": 0.0001,
+   "lQ": 0.0004,
+   "lTurb": 0.0066,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.05463870385501779
+ },
+ {
+  "model": "EC_coli ~ lQ",
+  "AIC": 269.1679389332239,
+  "params": {
+   "Intercept": 2.553,
+   "lQ": 0.094,
+   "alpha": 1.442
+  },
+  "p": {
+   "Intercept": 0.0001,
+   "lQ": 0.8726,
+   "alpha": 0.0
+  },
+  "pseudoR2": 9.820351201583755e-05
+ },
+ {
+  "model": "EC_coli ~ lTurb",
+  "AIC": 265.10861928451067,
+  "params": {
+   "Intercept": 2.272,
+   "lTurb": -0.481,
+   "alpha": 1.281
+  },
+  "p": {
+   "Intercept": 0.0,
+   "lTurb": 0.0416,
+   "alpha": 0.0001
+  },
+  "pseudoR2": 0.015521514671120507
+ },
+ {
+  "model": "EC_coli ~ lQ + lTurb",
+  "AIC": 265.8057083598908,
+  "params": {
+   "Intercept": 1.466,
+   "lQ": 0.653,
+   "lTurb": -0.607,
+   "alpha": 1.231
+  },
+  "p": {
+   "Intercept": 0.0436,
+   "lQ": 0.2526,
+   "lTurb": 0.0201,
+   "alpha": 0.0001
+  },
+  "pseudoR2": 0.020471901026966832
+ },
+ {
+  "model": "EC_coli ~ lQ + lTurb + C(season)",
+  "AIC": 258.2145203967758,
+  "params": {
+   "Intercept": 1.719,
+   "C(season)[T.wet]": 1.311,
+   "lQ": -0.242,
+   "lTurb": -0.448,
+   "alpha": 0.903
+  },
+  "p": {
+   "Intercept": 0.0066,
+   "C(season)[T.wet]": 0.0008,
+   "lQ": 0.6566,
+   "lTurb": 0.0832,
+   "alpha": 0.0003
+  },
+  "pseudoR2": 0.05691344521220287
+ },
+ {
+  "model": "FS ~ lQ",
+  "AIC": 190.77124372801723,
+  "params": {
+   "Intercept": 0.954,
+   "lQ": 0.905,
+   "alpha": 4.735
+  },
+  "p": {
+   "Intercept": 0.3029,
+   "lQ": 0.249,
+   "alpha": 0.0012
+  },
+  "pseudoR2": 0.007207281095732765
+ },
+ {
+  "model": "FS ~ lTurb",
+  "AIC": 188.23167349210544,
+  "params": {
+   "Intercept": 2.41,
+   "lTurb": 1.032,
+   "alpha": 4.203
+  },
+  "p": {
+   "Intercept": 0.0,
+   "lTurb": 0.0302,
+   "alpha": 0.0016
+  },
+  "pseudoR2": 0.02085262324145387
+ },
+ {
+  "model": "FS ~ lQ + lTurb",
+  "AIC": 190.17911160539595,
+  "params": {
+   "Intercept": 2.161,
+   "lQ": 0.185,
+   "lTurb": 0.959,
+   "alpha": 4.19
+  },
+  "p": {
+   "Intercept": 0.0635,
+   "lQ": 0.8195,
+   "lTurb": 0.0919,
+   "alpha": 0.0017
+  },
+  "pseudoR2": 0.021135043045337754
+ },
+ {
+  "model": "FS ~ lQ + lTurb + C(season)",
+  "AIC": 192.16151903917066,
+  "params": {
+   "Intercept": 2.161,
+   "C(season)[T.wet]": 0.142,
+   "lQ": 0.105,
+   "lTurb": 0.936,
+   "alpha": 4.184
+  },
+  "p": {
+   "Intercept": 0.0644,
+   "C(season)[T.wet]": 0.8944,
+   "lQ": 0.9184,
+   "lTurb": 0.1171,
+   "alpha": 0.0017
+  },
+  "pseudoR2": 0.021229569505748613
+ },
+ {
+  "model": "HPC37 ~ lQ",
+  "AIC": 487.41258253993317,
+  "params": {
+   "Intercept": 8.206,
+   "lQ": -2.172,
+   "alpha": 1.913
+  },
+  "p": {
+   "Intercept": 0.0,
+   "lQ": 0.0003,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.018612261458559987
+ },
+ {
+  "model": "HPC37 ~ lTurb",
+  "AIC": 496.1507930371754,
+  "params": {
+   "Intercept": 5.956,
+   "lTurb": -0.261,
+   "alpha": 2.256
+  },
+  "p": {
+   "Intercept": 0.0,
+   "lTurb": 0.5396,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.0007989076954678653
+ },
+ {
+  "model": "HPC37 ~ lQ + lTurb",
+  "AIC": 487.37876252192797,
+  "params": {
+   "Intercept": 9.212,
+   "lQ": -2.801,
+   "lTurb": 0.61,
+   "alpha": 1.84
+  },
+  "p": {
+   "Intercept": 0.0,
+   "lQ": 0.0001,
+   "lTurb": 0.1343,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.022758322655256902
+ },
+ {
+  "model": "HPC37 ~ lQ + lTurb + C(season)",
+  "AIC": 480.24965318046594,
+  "params": {
+   "Intercept": 7.642,
+   "C(season)[T.wet]": -2.094,
+   "lQ": -0.649,
+   "lTurb": 0.472,
+   "alpha": 1.537
+  },
+  "p": {
+   "Intercept": 0.0,
+   "C(season)[T.wet]": 0.0003,
+   "lQ": 0.4252,
+   "lTurb": 0.1301,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.041368546601307954
+ },
+ {
+  "model": "HPC22 ~ lQ",
+  "AIC": 617.491961256551,
+  "params": {
+   "Intercept": 10.631,
+   "lQ": -2.873,
+   "alpha": 1.412
+  },
+  "p": {
+   "Intercept": 0.0,
+   "lQ": 0.0,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.034562587044313364
+ },
+ {
+  "model": "HPC22 ~ lTurb",
+  "AIC": 634.0101977922553,
+  "params": {
+   "Intercept": 7.45,
+   "lTurb": -0.751,
+   "alpha": 1.952
+  },
+  "p": {
+   "Intercept": 0.0,
+   "lTurb": 0.0279,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.00848321959874565
+ },
+ {
+  "model": "HPC22 ~ lQ + lTurb",
+  "AIC": 619.4880653044838,
+  "params": {
+   "Intercept": 10.667,
+   "lQ": -2.895,
+   "lTurb": 0.02,
+   "alpha": 1.412
+  },
+  "p": {
+   "Intercept": 0.0,
+   "lQ": 0.0,
+   "lTurb": 0.9502,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.03456873806202587
+ },
+ {
+  "model": "HPC22 ~ lQ + lTurb + C(season)",
+  "AIC": 614.9160200995786,
+  "params": {
+   "Intercept": 10.239,
+   "C(season)[T.wet]": -1.245,
+   "lQ": -2.033,
+   "lTurb": 0.017,
+   "alpha": 1.234
+  },
+  "p": {
+   "Intercept": 0.0,
+   "C(season)[T.wet]": 0.007,
+   "lQ": 0.002,
+   "lTurb": 0.9546,
+   "alpha": 0.0
+  },
+  "pseudoR2": 0.044944832471204066
+ }
+]
