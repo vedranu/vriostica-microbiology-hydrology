@@ -31,6 +31,7 @@ authors:
     affiliation: "Faculty of Agriculture and Food Technology, University of Mostar"
 version: 1.0.0
 date-released: "2026-12-08"
+doi: "10.5281/zenodo.24987566"
 license: "MIT (code), CC-BY-4.0 (data)"
 repository-code: "https://github.com/vedranu/vriostica-microbiology-hydrology"
 keywords: [karst spring, faecal indicator bacteria, Escherichia coli, intestinal enterococci, total coliforms, heterotrophic plate count, turbidity, drinking water, Vrioštica, Bosnia and Herzegovina]

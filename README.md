@@ -1,5 +1,7 @@
 # vriostica-microbiology-hydrology
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24987566.svg)](https://doi.org/10.5281/zenodo.24987566)
+
 Data and fully reproducible analysis for the manuscript
 
 > **Seasonal and hydrological patterns of faecal indicator bacteria and heterotrophic plate counts in a karst drinking-water spring in Bosnia and Herzegovina**
@@ -62,7 +64,7 @@ Software used to generate the committed outputs: Python 3.11, pandas 3.0.2, nump
 The tidy dataset is `data/processed/vriostica_tidy.csv`; each column is described in `data/processed/data_dictionary.csv`. Values below the limit of quantification are listed in `data/processed/censored_values.csv`. See `docs/DATA_PROVENANCE.md` for origin, cleaning decisions and known issues, and `docs/METHODS.md` for the statistical protocol.
 
 ## How to cite
-See `CITATION.cff`. Please also cite the doctoral dissertation from which the data originate: Bubalo, M. (2025). *Učinak interakcije hidroloških prilika i antropogenih utjecaja na kakvoću voda u slivu rijeke Trebižat*. University of Mostar.
+This repository is archived on Zenodo: https://doi.org/10.5281/zenodo.24987566 (version 1.0.0). See `CITATION.cff`. Please also cite the doctoral dissertation from which the data originate: Bubalo, M. (2025). *Učinak interakcije hidroloških prilika i antropogenih utjecaja na kakvoću voda u slivu rijeke Trebižat*. University of Mostar.
 
 ## Licence
 Code: MIT. Data: CC BY 4.0. Hydrological data courtesy of Agencija za vodno područje Jadranskog mora, Mostar.
