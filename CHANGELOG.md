@@ -6,6 +6,7 @@
 - Manuscript files and typesetting scripts are not part of the public repository while the paper is under review.
 
 - Archived on Zenodo, DOI 10.5281/zenodo.24987566.
+- 2026-12-12: Figure 4 (outputs/fig3_scatter.png) redrawn after the reviewer's comment: panel letters, units on the y axes, semi-transparent markers with edges, legend. No numerical changes; the Zenodo archive v1.0.0 holds the previous drawing of the same data.
 
 ## Development history before the public release
 - 0.3.1 (2026-12-08): Figure 4 redrawn with plain-number axis ticks. No numerical changes.

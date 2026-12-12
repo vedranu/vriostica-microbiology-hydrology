@@ -144,21 +144,26 @@ for a,v in zip(axs,mic):
 axs[0].set_ylabel("count + 1 (log)"); fig.text(.5,.01,"Hydrological regime (Ward clusters of physico-chemical + discharge data)",ha="center",fontsize=8)
 plt.tight_layout(rect=(0,.04,1,1)); plt.savefig(OUT+"fig2_regime_box.png",dpi=600); plt.close()
 
-fig,axs=plt.subplots(2,3,figsize=(7.2,4.6))
+fig,axs=plt.subplots(2,3,figsize=(7.2,5.0))
+letters=iter("abcdef")
 for j,(x,xl) in enumerate([("Q_K","Q Klobuk (m³/s)"),("Turb","Turbidity (NTU)")]):
     for a,v in zip(axs[j],["TC","FS","HPC22"]):
-        a.scatter(df[x].clip(lower=0.01),df[v]+1,s=18,color=[C1 if s=="wet" else C2 for s in df.season],edgecolor="white",lw=.5,zorder=3)
+        # semi-transparent markers with dark edges so that coinciding samples remain visible
+        a.scatter(df[x].clip(lower=0.01),df[v]+1,s=20,color=[C1 if s=="wet" else C2 for s in df.season],alpha=.7,edgecolor="#333",lw=.4,zorder=3,clip_on=False)
         a.set_xscale("log"); a.set_yscale("log"); a.set_xlabel(xl)
-        # explicit, plain-number ticks so that axis labels cannot overlap (editor request, Dec 2026)
+        # explicit, plain-number ticks so that axis labels cannot overlap
         xt=[3,10,30,60] if x=="Q_K" else [0.01,0.1,1,10]
         a.set_xticks(xt); a.set_xticklabels([f"{t:g}" for t in xt]); a.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
         if x=="Q_K": a.set_xlim(2.3,90)
         else: a.set_xlim(0.007,13)
+        lo,hi=(df[v]+1).min(),(df[v]+1).max(); a.set_ylim(lo/1.6,hi*1.8)
         a.yaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
         rr=stats.spearmanr(df[x],df[v]); ptxt="p < 0.001" if rr.pvalue<0.001 else f"p = {rr.pvalue:.3f}"
-        a.set_title(mnames[v].split(" (")[0]+"\n"+f"ρ = {rr.statistic:.2f}, {ptxt}".replace("-","−"),fontsize=8,linespacing=1.4)
-axs[0,0].set_ylabel("count + 1"); axs[1,0].set_ylabel("count + 1")
-plt.tight_layout(); plt.savefig(OUT+"fig3_scatter.png",dpi=600); plt.close()
+        a.set_title(f"({next(letters)}) "+mnames[v].split(" (")[0]+"\n"+f"ρ = {rr.statistic:.2f}, {ptxt}".replace("-","−"),fontsize=8,linespacing=1.4)
+        a.set_ylabel("count + 1 (CFU/mL)" if v=="HPC22" else "count + 1 (CFU/100 mL)",fontsize=7.5)
+from matplotlib.lines import Line2D
+fig.legend(handles=[Line2D([],[],marker="o",ls="",mfc=C1,mec="#333",mew=.4,alpha=.8,label="wet season (Nov-Apr)"),Line2D([],[],marker="o",ls="",mfc=C2,mec="#333",mew=.4,alpha=.8,label="dry season (May-Oct)")],loc="lower center",ncol=2,frameon=False,fontsize=8)
+plt.tight_layout(rect=(0,.05,1,1),w_pad=1.2,h_pad=1.4); plt.savefig(OUT+"fig3_scatter.png",dpi=600); plt.close()
 
 fig,ax=plt.subplots(1,2,figsize=(7.2,3.2))
 for a,(name,lab) in zip(ax,[("FS_pos","Intestinal enterococci detected"),("TC_gt100","Total coliforms > 100 CFU/100 mL")]):
